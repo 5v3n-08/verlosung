@@ -67,6 +67,7 @@ body {
   position: relative;
   /* background-color: #001e4b; */
   background-color: black;
+  cursor: none;
   height: 100vh;
   width: 100%;
   display: flex;
